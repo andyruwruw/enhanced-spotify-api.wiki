@@ -1,0 +1,1 @@
+Artist Data Access Object
