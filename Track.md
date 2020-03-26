@@ -29,7 +29,92 @@ let myTrack = new Track(track);
 ```
 
 # Methods
+- Contains Full Object
+- Contains Simplified Object
+- Contains Link Object
+- Contains Audio Features
+- Contains Audio Analysis
+- Get Full Object
+- Get Simplified Object
+- Get Link Object
+- Get Audio Features
+- Get Audio Analysis
+- Retrieve Full Object
+- Retrieve Audio Features
+- Retrieve Audio Analysis
+- Play Track
+- Get Artists
+- Get Album
+- Add Methods
 
+# Contains Full Object
+```
+Track.containsFullObject()
+```
+# Contains Simplified Object
+```
+Track.containsSimplifiedObject()
+```
+# Contains Link Object
+```
+Track.containsLinkObject()
+```
+# Contains Audio Features
+```
+Track.containsAudioFeatures()
+```
+# Contains Audio Analysis
+```
+Track.containsAudioAnalysis()
+```
+# Get Full Object
+```
+Track.getFullObject(enhancedSpotifyAPI)
+```
+# Get Simplified Object
+```
+Track.getSimplifiedObject(enhancedSpotifyAPI)
+```
+# Get Link Object
+```
+Track.getLinkObject(enhancedSpotifyAPI)
+```
+# Get Audio Features
+```
+Track.getAudioFeatures(enhancedSpotifyAPI)
+```
+# Get Audio Analysis
+```
+Track.getAudioAnalysis(enhancedSpotifyAPI)
+```
+# Retrieve Full Object
+```
+Track.retrieveFullObject(enhancedSpotifyAPI)
+```
+# Retrieve Audio Features
+```
+Track.retrieveAudioFeatures(enhancedSpotifyAPI)
+```
+# Retrieve Audio Analysis
+```
+Track.retrieveAudioAnalysis(enhancedSpotifyAPI)
+```
+# Play Track
+```
+Track.play(enhancedSpotifyAPI, position_ms)
+```
+# Get Artists
+```
+Track.getArtists(enhancedSpotifyAPI)
+```
+# Get Album
+```
+Track.getAlbum(enhancedSpotifyAPI)
+```
+# Add Methods
+```
+Track.containsSimplifiedObject(methods)
+```
 # Properties
 
 
