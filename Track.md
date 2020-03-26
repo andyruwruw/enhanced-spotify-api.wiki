@@ -1,5 +1,5 @@
 # Usage
-## Importing Class
+## Importing the Track Class
 First load in either the entire package or just the track object.
 ```
 let EnhancedSpotifyAPI = require('enhanced-spotify-api');
@@ -10,7 +10,7 @@ or
 let { Track } = require('enhanced-spotify-api');
 ```
 
-## Creating a **Track** Instance
+## Creating a New **Track** Instance
 
 When creating a new instance of a Track, you'll need to pass in a Spotify Track ID.
 ```
