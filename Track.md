@@ -39,12 +39,21 @@ let myTrack = new Track(track);
 - Get Link Object
 - Get Audio Features
 - Get Audio Analysis
+- Get All Data
+- Get Current Data
+- Load Full Object
+- Load Audio Features
+- Load Audio Analysis
 - Retrieve Full Object
 - Retrieve Audio Features
 - Retrieve Audio Analysis
 - Play Track
 - Get Artists
 - Get Album
+- Is Liked
+- Like
+- Unlike
+- Get Recommendations
 - Add Methods
 
 # Contains Full Object
