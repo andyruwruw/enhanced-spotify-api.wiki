@@ -16,9 +16,7 @@ let myTrack = new Track(trackID);
 ```
 or 
 ```
-let track = {
-   id: ""
-};
+let track = { id: "" };
 let myTrack = new Track(track);
 ```
 
