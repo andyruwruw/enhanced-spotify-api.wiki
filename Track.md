@@ -1,3 +1,8 @@
+# Documentation
+- Usage
+- Methods
+- Properties
+
 # Usage
 ## Importing the Track Class
 First load in either the entire package or just the track object.
@@ -22,6 +27,10 @@ or
 let track = { id: "3HKpZgez8S4TS2F0sWLvAR" };
 let myTrack = new Track(track);
 ```
+
+# Methods
+
+# Properties
 
 
 
